@@ -4,3 +4,6 @@ shots/
 # graphify : graphe régénérable (graphify update .)
 .graphify/
 graphify-out/
+# Dossiers d'outils IA
+.agents/
+.codex/
