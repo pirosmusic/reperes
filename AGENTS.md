@@ -28,4 +28,4 @@ explicite de Fabien. Pour Engram, ne jamais lancer `--backend anthropic` /
 `--description-backend anthropic` sans `--model claude-haiku-5-5` / `--description-model
 claude-haiku-5-5` (sinon Engram prend claude-sonnet-4-6, trente fois plus cher), ou passer par
 `node "%USERPROFILE%\.claude\skills\engram-haiku\engram-haiku.mjs" <commande> .`, qui impose
-Haiku et lit la clé dans `D:\Claude\Projects\.secrets\anthropic\API_KEY.txt` (hors dépôt).
+Haiku et lit la clé dans `D:\AI-PROJETS\.secrets\anthropic\API_KEY.txt` (hors dépôt).
